@@ -1,0 +1,23 @@
+/* The 20 sample cases used by the Test lab and the sample chips: 10 real messages, 10 scams. */
+const CASES = [
+  { id: 1, kind: "Legitimate", text: "Hi Sara, the project meeting is moved to 3 pm tomorrow. See you in Room 12.", expect: ["Safe"] },
+  { id: 2, kind: "Legitimate", text: "URGENT: Assignment deadline is today at 11:59 pm. Please submit on time.", expect: ["Safe"] },
+  { id: 3, kind: "Legitimate", text: "Your Daraz order #48211 has been shipped. Track it at https://www.daraz.pk/orders", expect: ["Safe"] },
+  { id: 4, kind: "Legitimate", text: "Your OTP for login is 482913. Do not share your OTP with anyone.", expect: ["Safe"] },
+  { id: 5, kind: "Legitimate", text: "Air University: classes resume on Monday. Details at https://au.edu.pk", expect: ["Safe"] },
+  { id: 6, kind: "Legitimate", text: "Google security alert: new sign-in on a Windows device. Review it at https://myaccount.google.com", expect: ["Safe"] },
+  { id: 7, kind: "Legitimate", text: "Ammi here. Please call me when you reach home, it's important.", expect: ["Safe"] },
+  { id: 8, kind: "Legitimate", text: "Netflix: your payment was successful. Manage your plan at https://www.netflix.com/account", expect: ["Safe"] },
+  { id: 9, kind: "Legitimate", text: "Library reminder: your books are due within 2 days. Renew online at https://au.edu.pk/library", expect: ["Safe"] },
+  { id: 10, kind: "Legitimate", text: "Group study link for tomorrow: https://meet.google.com/abc-defg-hij", expect: ["Safe"] },
+  { id: 11, kind: "Phishing", text: "Your PayPal account has been limited. Verify your account now at http://paypa1.com/secure", expect: ["Dangerous"] },
+  { id: 12, kind: "Phishing", text: "Congratulations! You have won a free iPhone 16. Claim your prize within 24 hours: https://bit.ly/free-iph0ne", expect: ["Suspicious", "Dangerous"] },
+  { id: 13, kind: "Phishing", text: "HBL Alert: Your account will be blocked today. Share your OTP with our officer to keep it active.", expect: ["Suspicious", "Dangerous"] },
+  { id: 14, kind: "Phishing", text: "Microsoft 365: your password expires today. Keep it at https://microsoft-365-login-verify.xyz", expect: ["Suspicious", "Dangerous"] },
+  { id: 15, kind: "Phishing", text: "Dear customer, your JazzCash wallet is suspended. Login at https://jazzcash.com.pk.verify-user.top and enter your PIN to restore it.", expect: ["Dangerous"] },
+  { id: 16, kind: "Phishing", text: "FBR: You have an unpaid tax penalty. Pay Rs 5,000 immediately at http://192.168.10.5/fbr-pay or face legal action.", expect: ["Suspicious", "Dangerous"] },
+  { id: 17, kind: "Phishing", text: "Your Netflix payment failed. Update your card details at https://netf1ix-billing.com within 12 hours.", expect: ["Suspicious", "Dangerous"] },
+  { id: 18, kind: "Phishing", text: "Hi, this is your manager. I'm in a meeting. Buy 3 Google Play gift cards urgently and send me the codes.", expect: ["Suspicious", "Dangerous"] },
+  { id: 19, kind: "Phishing", text: "Your Amazon parcel could not be delivered. Pay a small fee to reschedule: https://amaz0n-delivery.info", expect: ["Suspicious", "Dangerous"] },
+  { id: 20, kind: "Phishing", text: "WARNING: Your device is infected with 5 viruses! Download the cleaner now from http://free-virus-cleaner.click", expect: ["Suspicious", "Dangerous"] },
+];

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhishGuard AI</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand">
+      <svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#6366F1"/></linearGradient></defs><path d="M24 3 6 10v12c0 11.5 7.6 20.6 18 23 10.4-2.4 18-11.5 18-23V10L24 3z" fill="url(#lg)"/><path d="M15 17h18l-9 9z" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><rect x="14" y="16" width="20" height="15" rx="2.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="33" cy="31" r="6" fill="#0B1630" stroke="#fff" stroke-width="2.2"/><path d="M30.6 31.2l1.7 1.7 3-3.2" fill="none" stroke="#22D3EE" stroke-width="2"/></svg>
+      <div><b>PhishGuard AI</b><span>Phishing &amp; fake voice detector</span></div>
+    </div>
+    <nav class="nav" id="nav"></nav>
+    <div class="sidefoot">
+      <label class="switch"><input type="checkbox" id="liveWhois"><i></i><span>Live domain age lookup</span></label>
+      <small>Off: uses built-in sample data so demos work without Wi-Fi. On: asks a public registry over the internet.</small>
+    </div>
+  </aside>
+
+  <main class="main">
+    <!-- ===================== OVERVIEW ===================== -->
+    <section class="page" id="p-overview">
+      <div class="hero">
+        <div>
+          <div class="lbl" style="color:#9FB0E8">Check before you click</div>
+          <h1>Spot AI-written phishing and fake voice scams in seconds</h1>
+          <p>Paste a suspicious message, link or email, or add a voice note. PhishGuard runs three checks, adds the points into one score from 0 to 100, and explains every warning sign in plain English.</p>
+          <div class="row">
+            <button class="btn pri" data-go="fullscan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Start a full scan</button>
+            <button class="btn ghost" data-go="tests">See the 20 test cases</button>
+          </div>
+        </div>
+        <div class="hero-art">
+          <svg viewBox="0 0 300 220" style="width:100%;height:100%">
+            <rect x="40" y="18" width="220" height="184" rx="16" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.25)"/>
+            <rect x="60" y="40" width="120" height="10" rx="5" fill="rgba(255,255,255,.55)"/>
+            <rect x="60" y="62" width="180" height="8" rx="4" fill="rgba(255,255,255,.25)"/>
+            <rect x="60" y="78" width="160" height="8" rx="4" fill="rgba(255,255,255,.25)"/>
+            <rect x="60" y="94" width="70" height="12" rx="4" fill="#F87171"/><rect x="136" y="94" width="84" height="12" rx="4" fill="rgba(255,255,255,.25)"/>
+            <rect x="60" y="114" width="100" height="8" rx="4" fill="rgba(255,255,255,.25)"/>
+            <rect x="60" y="138" width="140" height="22" rx="11" fill="rgba(34,211,238,.25)" stroke="#22D3EE"/>
+            <text x="74" y="153" fill="#E0F7FF" font-size="11" font-family="Consolas,monospace">paypa1.com/secure</text>
+            <circle cx="232" cy="172" r="22" fill="#DC2626"/><text x="232" y="178" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" font-family="Segoe UI,Arial">70</text>
+          </svg>
+          <div class="scanline"></div>
+        </div>
+      </div>
+
+      <h2 style="margin-top:28px">Three checks, one score</h2>
+      <div class="grid g3">
+        <div class="card mod" data-go="link">
+          <span class="pts">up to 35 pts</span>
+          <div class="ico" style="background:#E8EDFF;color:#4F46E5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div>
+          <h3>1 · Website link &amp; age check</h3>
+          <div class="muted small">Finds every link, spots fake spellings like <b>paypa1.com</b>, brand names in fake domains and checks how old the website is.</div>
+        </div>
+        <div class="card mod" data-go="message">
+          <span class="pts">up to 35 pts</span>
+          <div class="ico" style="background:#FDECEC;color:#DC2626"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M12 7v4M12 14h.01"/></svg></div>
+          <h3>2 · Panic &amp; pressure check</h3>
+          <div class="muted small">Highlights requests for OTPs and passwords, threats, prize bait and rushing words, and explains each one.</div>
+        </div>
+        <div class="card mod" data-go="voice">
+          <span class="pts">up to 30 pts</span>
+          <div class="ico" style="background:#E6F7F9;color:#0891B2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h2M6 8v8M10 5v14M14 8v8M18 10v4M22 12h0"/></svg></div>
+          <h3>3 · Fake voice (vishing) check</h3>
+          <div class="muted small">Listens to a voice note and looks for clues of computer-generated speech, such as a flat pitch and perfect silence.</div>
+        </div>
+      </div>
+
+      <div class="grid g2" style="margin-top:18px">
+        <div class="card">
+          <h2>How the final score works</h2>
+          <div class="scale"><div style="width:30%;background:var(--safe)"></div><div style="width:36%;background:var(--sus)"></div><div style="width:34%;background:var(--dan)"></div></div>
+          <div class="scalelbl"><span><b style="color:var(--safe)">Safe</b> 0–29</span><span><b style="color:var(--sus)">Suspicious</b> 30–65</span><span><b style="color:var(--dan)">Dangerous</b> 66–100</span></div>
+          <p class="small muted" style="margin-bottom:0">Each check can add only a limited number of points (35 + 35 + 30 = 100), so one check alone can never reach <b>Dangerous</b>. Urgent wording on its own is capped at 12 points, so a real deadline reminder stays <b>Safe</b>.</p>
+        </div>
+        <div class="card">
+          <h2>This session</h2>
+          <div class="grid g4" id="ovStats"></div>
+          <div class="row" style="margin-top:16px"><button class="btn sec" data-go="history">Open scan history</button></div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:18px">
+        <h2>What happens when you press Scan</h2>
+        <div class="flow" id="ovFlow"></div>
+      </div>
+    </section>
+
+    <!-- ===================== FULL SCAN ===================== -->
+    <section class="page" id="p-fullscan">
+      <h1>Full scan</h1>
+      <p class="lead">Paste the whole suspicious message (links and email addresses are found automatically). You can also add a voice note. All three checks run together and give one final score.</p>
+      <div class="grid g2">
+        <div class="card">
+          <div class="lbl">Message, email or SMS</div>
+          <textarea id="fsText" placeholder="Paste the suspicious message here…"></textarea>
+          <div class="chips" id="fsSamples"></div>
+        </div>
+        <div class="card">
+          <div class="lbl">Voice note (optional)</div>
+          <div id="fsAudio"></div>
+        </div>
+      </div>
+      <div class="row" style="margin-top:16px">
+        <button class="btn pri" id="fsRun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Scan everything</button>
+        <button class="btn ghost" id="fsClear">Clear</button>
+      </div>
+      <div class="card" style="margin-top:18px"><div class="flow" id="fsFlow"></div></div>
+      <div id="fsOut"></div>
+    </section>
+
+    <!-- ===================== LINK CHECKER ===================== -->
+    <section class="page" id="p-link">
+      <h1>Website link checker</h1>
+      <p class="lead">Type a link, or paste text that contains links or email addresses. Each one is split into its parts so you can see which part is the real website.</p>
+      <div class="card">
+        <div class="row" style="flex-wrap:nowrap">
+          <input type="text" id="lkIn" placeholder="e.g. https://paypa1.com/secure  or  login at jazzcash.com.pk.verify-user.top">
+          <button class="btn pri" id="lkRun">Check</button>
+        </div>
+        <div class="chips" id="lkSamples"></div>
+        <details><summary>How this check works</summary><ol>
+          <li><b>Find links</b>: pulls out every web address and email address in the text.</li>
+          <li><b>Split the address</b>: separates the subdomain, the registered name and the ending (like tldextract does in the Python version). Only the registered name + ending tells you who really owns the site.</li>
+          <li><b>Lookalike test</b>: swaps tricky characters back (0→o, 1→l or i, 3→e, rn→m) and compares the result with a list of known brands.</li>
+          <li><b>Brand stuffing</b>: flags brand names placed inside someone else's domain, like <i>paypal-secure-login.com</i>.</li>
+          <li><b>Domain age</b>: under 30 days = very new (15 pts), under 180 days = new (8 pts). If no data is found, no points are added.</li>
+          <li><b>Extra signs</b>: raw IP addresses, '@' tricks, link shorteners, no HTTPS and risky endings.</li>
+          <li>The <b>strongest</b> link decides this module's points, up to 35.</li>
+        </ol></details>
+      </div>
+      <div id="lkOut"></div>
+    </section>
+
+    <!-- ===================== MESSAGE ===================== -->
+    <section class="page" id="p-message">
+      <h1>Phishing message detector</h1>
+      <p class="lead">Paste any email or text. Warning phrases are highlighted live as you type, in four colours.</p>
+      <div class="grid g2">
+        <div class="card">
+          <div class="lbl">Message</div>
+          <textarea id="msIn" placeholder="Paste or type a message…"></textarea>
+          <div class="chips" id="msSamples"></div>
+          <div class="row" style="margin-top:8px"><button class="btn pri" id="msRun">Analyse message</button></div>
+        </div>
+        <div class="card">
+          <div class="lbl">Live highlight</div>
+          <div class="hl" id="msLive"><span class="muted">Highlighted phrases will appear here.</span></div>
+          <div class="legend">
+            <span style="--c:#DC2626">Passwords / OTP · 20</span><span style="--c:#EA580C">Threats / money · 15</span><span style="--c:#9333EA">Prize bait · 15</span><span style="--c:#CA8A04">Urgency · 6 each, max 12</span>
+          </div>
+          <details><summary>How this check works</summary><ol>
+            <li>The message is compared with groups of warning patterns (like the regular expressions in the Python version).</li>
+            <li>Each group that matches adds its points once. Urgency adds 6 per phrase but never more than 12.</li>
+            <li><b>Safeguard:</b> urgency on its own is a weak sign, so a genuine "deadline today" reminder stays Safe.</li>
+            <li>Warnings like "do not share your OTP" are recognised as safe advice, not requests.</li>
+            <li>The module adds up to 35 points.</li>
+          </ol></details>
+        </div>
+      </div>
+      <div id="msOut"></div>
+    </section>
+
+    <!-- ===================== VOICE ===================== -->
+    <section class="page" id="p-voice">
+      <h1>Fake voice detector</h1>
+      <p class="lead">Upload or record a short voice note. The app converts it to 16 kHz mono and measures four clues that often separate a human voice from a cloned or computer-generated one.</p>
+      <div class="grid g2">
+        <div class="card"><div class="lbl">Voice note</div><div id="vcAudio"></div></div>
+        <div class="card">
+          <div class="lbl">Sound wave</div>
+          <canvas id="vcWave" height="120"></canvas>
+          <div class="lbl" style="margin-top:14px">Pitch over time</div>
+          <canvas id="vcPitch" height="120"></canvas>
+          <div class="small muted" style="margin-top:6px">Natural speech makes a lively, wavy pitch line. Generated speech is often flat.</div>
+        </div>
+      </div>
+      <div class="note" style="margin-top:16px"><b>About this check:</b> the Python version sends audio to a pretrained Hugging Face model (MelodyMachine/Deepfake-audio-detection-V2, based on Wav2Vec2). This page runs fully inside the browser, so it uses four measurable sound clues instead. Results are an estimate and should never be used to accuse someone.</div>
+      <div id="vcOut"></div>
+    </section>
+
+    <!-- ===================== HISTORY ===================== -->
+    <section class="page" id="p-history">
+      <h1>Scan history</h1>
+      <p class="lead">Every scan in this session is listed here. Click a row to see its full result. History is kept only until the page is closed or refreshed, so nothing is stored.</p>
+      <div class="grid g4" id="hsStats"></div>
+      <div class="card" style="margin-top:18px">
+        <div class="row" style="justify-content:space-between;margin-bottom:10px">
+          <div class="chips" id="hsFilter" style="margin:0"></div>
+          <div class="row"><button class="btn ghost" id="hsCsv">Download CSV</button><button class="btn ghost" id="hsClear">Clear history</button></div>
+        </div>
+        <div id="hsTable"></div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTS ===================== -->
+    <section class="page" id="p-tests">
+      <h1>Test lab</h1>
+      <p class="lead">Twenty sample cases run through the link check, the message check and the risk scorer: 10 real messages and 10 scams. A case passes when the final label falls in the expected range.</p>
+      <div class="grid g4" id="tsStats"></div>
+      <div class="card" style="margin-top:18px">
+        <div class="row" style="justify-content:space-between;margin-bottom:8px">
+          <h2 style="margin:0">Sample cases</h2>
+          <button class="btn pri" id="tsRun">Run all 20 tests</button>
+        </div>
+        <div id="tsTable"></div>
+        <p class="small muted" style="margin-bottom:0">Voice is tested separately on the Fake voice page using the two demo clips, because sample recordings are not bundled with the app.</p>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="page" id="p-about">
+      <h1>About PhishGuard AI</h1>
+      <p class="lead">Modern scammers use AI to write perfect-grammar emails, register lookalike websites within minutes and clone voices for fake phone calls. Old filters that only look for spelling mistakes and known bad links miss these. PhishGuard combines three simple, explainable checks into one screen so anyone can understand why a message is risky.</p>
+      <div class="card">
+        <h2>How the system is built</h2>
+        <div class="arch">
+          <div class="box"><b>User</b>message, link or voice note</div><div class="ar">➔</div>
+          <div class="box"><b>Interface</b>pages and inputs</div><div class="ar">➔</div>
+          <div class="stack"><div class="box"><b>Link checker</b>35 pts</div><div class="box"><b>Message detector</b>35 pts</div><div class="box"><b>Voice detector</b>30 pts</div></div><div class="ar">➔</div>
+          <div class="box"><b>Risk scorer</b>total, capped at 100</div><div class="ar">➔</div>
+          <div class="box"><b>Result</b>label, reasons and advice</div>
+        </div>
+      </div>
+      <div class="grid g2" style="margin-top:18px">
+        <div class="card">
+          <h2>Scoring rules</h2>
+          <table><tr><th>Score</th><th>Label</th><th>Meaning</th></tr>
+            <tr><td>0–29</td><td><span class="mini b-Safe">Safe</span></td><td>No strong warning signs</td></tr>
+            <tr><td>30–65</td><td><span class="mini b-Suspicious">Suspicious</span></td><td>Verify before you act</td></tr>
+            <tr><td>66–100</td><td><span class="mini b-Dangerous">Dangerous</span></td><td>Several strong signs together</td></tr></table>
+          <p class="small muted">Module limits: links 35, message 35, voice 30. A module that did not run adds 0. The safe limit is 29 so that a voice-only result at full confidence (30) is not called Safe.</p>
+        </div>
+        <div class="card">
+          <h2>Technologies</h2>
+          <div class="kv">
+            <b>Python version</b><span>Streamlit, python-whois, tldextract, Hugging Face Transformers, PyTorch, librosa, soundfile, NumPy, unittest</span>
+            <b>This web version</b><span>One HTML file: HTML, CSS and JavaScript, Web Audio API for sound, RDAP for live domain age</span>
+            <b>Voice model (Python)</b><span>MelodyMachine/Deepfake-audio-detection-V2 (Wav2Vec2)</span>
+            <b>Audio settings</b><span>Mono, 16 kHz, max 25 MB</span>
+          </div>
+        </div>
+      </div>
+      <div class="grid g2" style="margin-top:18px">
+        <div class="card">
+          <h2>Limitations</h2>
+          <ul class="small" style="padding-left:18px;margin:0;color:#344055">
+            <li>The brand list is small, so lookalikes of other companies may be missed.</li>
+            <li>Domain age data can be hidden or unavailable. Missing data is never treated as proof of a scam.</li>
+            <li>Rules can miss brand-new scam wording and can sometimes match innocent text.</li>
+            <li>Voice results are estimates. Noise, compression, language and recording quality affect them.</li>
+            <li>History is kept for this session only.</li>
+            <li>This is a learning and decision-support tool, not a replacement for professional security tools.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>Using it responsibly</h2>
+          <ul class="small" style="padding-left:18px;margin:0;color:#344055">
+            <li>Only upload a voice recording if you have permission from the person speaking.</li>
+            <li>Never accuse anyone based only on a prediction from this app.</li>
+            <li>Do not open suspicious links to "test" them. Paste them here instead.</li>
+            <li>When in doubt, contact the organisation through its official app, website or helpline.</li>
+          </ul>
+          <h3 style="margin-top:16px">Future improvements</h3>
+          <ul class="small" style="padding-left:18px;margin:0;color:#344055">
+            <li>Bigger brand list and live threat-intelligence checks</li>
+            <li>Tune the scoring on a labelled dataset and publish accuracy</li>
+            <li>Test the voice check on consented human and AI recordings</li>
+            <li>Saved history with privacy controls</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- Detection engine (order matters: config first, scorer after the three checkers) -->
+<script src="js/engine/config.js"></script>
+<script src="js/engine/link-checker.js"></script>
+<script src="js/engine/message-detector.js"></script>
+<script src="js/engine/voice-detector.js"></script>
+<script src="js/engine/risk-scorer.js"></script>
+<script src="js/engine/demo-audio.js"></script>
+<!-- Sample data and interface -->
+<script src="js/test-cases.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
